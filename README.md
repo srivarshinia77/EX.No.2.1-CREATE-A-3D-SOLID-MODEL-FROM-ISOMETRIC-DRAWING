@@ -11,66 +11,39 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE
+1. Open the 3D modelling software and select the sketch plane.
 
- ### STEP-1:  Start the sketch command
+<img width="289" height="456" alt="Screenshot 2026-10-23 214519" src="https://github.com/user-attachments/assets/ee3cf330-8afd-443f-80b5-f3642dfcc08f" /> <br>
+2.Select the Line command and draw the main rectangular base according to the given dimensions.
 
-   Select Sketch > Create Sketch.
+<img width="144" height="84" alt="Screenshot 2026-10-23 214552" src="https://github.com/user-attachments/assets/4272c3a5-3a64-4a49-b7da-3d48fa5a63ac" /> <br>
+3.Draw the vertical and horizontal lines to form the main block.
 
- ### STEP-2:  Select the Sketch Plane
+<img width="224" height="282" alt="Screenshot 2026-10-23 214530" src="https://github.com/user-attachments/assets/820fe053-9a5d-477d-b1e2-0fa78cd60cd0" /> <br>
+ 4.Draw the front circular projection with a diameter of 40 mm.
+ 5.Draw the upper sloping block and set the sloping face at an angle of 45°.
+ 6.Draw the small square projection on the top-left side.
+ 7.Draw a circle of 20 mm diameter on the top-right side.
+ 8.Draw the required projections according to the dimensions shown in the drawing.
+ 9.Click Finish Sketch to complete the 2D sketch.
+ 10.Select the sketch and use the Extrude command to give the required thickness.
+ the shape and dimensions of the final 3D model.
+ 12.Save the completed model.
 
-   Select the Front (XZ) Plane
 
-### STEP-3: Create a Rectangle 
 
-   1.	Select Sketch > Rectangle > Center Rectangle.
-   2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-   3.	Click once to begin placing the rectangle.
-   4.	Type the Tab button and enter the values 100 mm and 60mm for the width and height respectively.
-   5.	Click again to place the rectangle.
-   6.	Click Finish Sketch after completing.
 
- ### STEP-4: Extrude Rectangle in XZ Plane
-   1.	Select Extrude.
-   2.	Select the Rectangle sketch.
-   3.	Click again to place the value.
-   4.	Type in the value of 30mm. 
-   5.	Press ENTER to accept the value.
 
- ### STEP-5:  Start the sketch command
-   Select Sketch > Create Sketch.
- ### STEP-6: Select the Sketch Plane
-   Select the FRON SURFACE of rectangular block 
- ### STEP-7: Create a CIRCLE 
-   1.	Select Sketch >CIRCLE  > CENTER CIRCLE.
-   2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-   3.	Click once to begin placing the CIRCLE.
-   4.	Type the Tab button and enter the value DIA 100mm .
-   5.	Click again to place the circle.
-   6.	Click Finish Sketch after completing.
-
- ### STEP-8:  Extrude CIRCLE 
-   1.	Select Extrude.
-   2.	Select the Rectangle sketch.
-   3.	Click again to place the value.
-   4.	Type in the value of 20mm. 
-   5.	Press ENTER to accept the value.
-
- ### STEP-9: Start the sketch command
-   Select Sketch > Create Sketch.
-   
- ### STEP-10: Select the Sketch Plane
-   Select the TOP SURFACE OF RECTANGLE.
-   
- ### STEP-11: Create a line
-	1.Select Line command.
-	2. Draw the projections in the diagram 
-	3. Click Finish Sketch.
-	4. extrude the sketch.
+  
 
 ## INPUT
-![image](https://user-images.githubusercontent.com/113594316/198495472-9a69edb1-f0c6-470c-b9ae-fe282fa6a678.png)
+
+<img width="970" height="621" alt="Screenshot 2026-10-23 214729" src="https://github.com/user-attachments/assets/a4cbaa0f-d8a3-4acd-bb1b-fbba2bb0172a" />
+
 
 ## OUTPUT
+
+<img width="923" height="651" alt="Screenshot 2026-10-24 213433" src="https://github.com/user-attachments/assets/30f4aa17-1ed6-4bb1-8ced-9ce4a8061f68" />
 
 ## RESULT: 
  Thus, the 3D model is created from given isometric drawing.
